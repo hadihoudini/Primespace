@@ -1,0 +1,4 @@
+primespace_backend/venv/
+primespace_backend/__pycache__/
+primespace_backend/*.db
+primespace_backend/.env
